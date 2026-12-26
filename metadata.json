@@ -1,0 +1,6 @@
+{
+  "name": "MAISON ÉTOILE",
+  "description": "An Experience Beyond Taste — Luxury Fine Dining & Modern European Digital Menu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
